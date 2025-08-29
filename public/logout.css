@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url('https://i.postimg.cc/XYjWrv36/dark-hexagonal-background-with-gradient-color_79603-1409.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.box {
+    position: relative;
+    width: 400px;
+    padding: 40px 30px;
+    background: #1c1c1c;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+}
+
+
+
+h2 {
+    color: #45f3ff;
+    font-size: 28px;     /*heading above box*/
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #ffecec;
+     font-size: 16px;        /*  information inside box */
+    margin-bottom: 30px;
+}
+
+
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 20px;
+    color: #020202;
+    background: #45f3ff;
+    border: none;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(90deg, #45f3ff, #d9138a);
+}
